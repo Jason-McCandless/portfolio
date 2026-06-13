@@ -26,10 +26,10 @@ export default function Home() {
             Jason McCandless
           </h1>
           <h2 className="text-xl text-blue-700 dark:text-blue-300 mb-4">
-            Data Platform Engineer &#8594; Full Stack Developer
+            Data Platform Engineer | Full Stack Developer
           </h2>
           <p className="text-zinc-700 dark:text-zinc-300 text-center mb-6 max-w-md">
-            After years in platform and data engineering, I’m channeling my passion into building full stack web applications.
+            I am a Data Platform Engineer with a passion for building web applications. I have experience in data engineering, cloud computing, data governance, and full-stack development. I am currently working on expanding my skill set in web development, AI, and cloud technologies.
           </p>
           <p className="text-zinc-700 dark:text-zinc-300 text-center mb-6 max-w-md">
             My other interests include golf, travelling, & online gaming.
@@ -53,7 +53,7 @@ export default function Home() {
             <li>
               <div className="font-semibold text-blue-700 dark:text-blue-300">2025–Present</div>
               <div>Freelance Full Stack</div>
-              <div className="text-zinc-500 dark:text-zinc-400 text-sm">Building a portfolio of web applications. Undertaking the <b>AWS Cloud Practitioner</b> certification course.</div>
+              <div className="text-zinc-500 dark:text-zinc-400 text-sm">Building a portfolio of web applications. Undertook the <b><a className='text-blue-700 dark:text-blue-300' href="https://aws.amazon.com/certification/certified-cloud-practitioner/">AWS Cloud Practitioner</a></b> certification course.</div>
             </li>
             <li>
               <div className="font-semibold text-blue-700 dark:text-blue-300">2022–2025</div>
@@ -77,7 +77,12 @@ export default function Home() {
               <br></br>
               <div className="text-zinc-500 dark:text-zinc-400 text-sm"><b>Tech:</b> Ab Initio, Delphix, Bash, RHEL, SQL, ETL</div>
             </li>
-            {/* Add more timeline items as needed */}
+            <li>
+              <div className="font-semibold text-green-700 dark:text-green-300">2017-2021</div>
+              <div>Education</div>
+              <div className="text-zinc-500 dark:text-zinc-400 text-sm">Computer Science at Ulster University - Magee Campus</div>
+              <div className="text-zinc-500 dark:text-zinc-400 text-sm"><b>Result:</b> 1st Class Honors</div>
+            </li>
           </ul>
         </section>
 
@@ -90,7 +95,7 @@ export default function Home() {
               <div className="text-zinc-500 dark:text-zinc-400 text-sm">A golf-themed social media platform.</div>
               <div className="text-zinc-500 dark:text-zinc-400 text-sm">Users can create accounts, share their golfing experiences, and connect with other golf enthusiasts. They can sign up to clubs and participate in discussions/competitions, as well as log rounds across the world.</div>
               <br></br>
-              <div className="text-zinc-500 dark:text-zinc-400 text-sm"><b>Tech:</b> HTML, CSS, SQL, RESTful APIs, Next.js, TypeScript, Mantine, Vercel, Render, Supabase</div>
+              <div className="text-zinc-500 dark:text-zinc-400 text-sm"><b>Tech:</b> Github Co-Pilot, ChatGPT, HTML, CSS, SQL, RESTful APIs, Next.js, TypeScript, Mantine, Vercel, Render, Supabase</div>
               <a href="https://greensided.com" target="_blank" rel="noopener noreferrer" className="text-blue-600 dark:text-blue-400 hover:underline text-sm">Visit the site</a>
             </li>
             <li>
